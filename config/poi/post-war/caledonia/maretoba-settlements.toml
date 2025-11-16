@@ -1,0 +1,9 @@
+[Kharkhoof]
+    name = "Kharkhoof"
+    class = "settlement"
+    x = 3860
+    y = 3817
+    zoom_level = 1
+    description = ""
+    link = ""
+    from = 8

@@ -1,0 +1,72 @@
+[TourHennire]
+    name = "Tour Hennire"
+    class = "intra-settlement"
+    x = 3689
+    y = 3252
+    zoom_level = 2
+    description = "A magnificent landmark monument that in the past used to bring people from all over the world to Foinris. Name means: Neigh Tower."
+    link = ""
+    from = 2
+[EAMSStation5]
+    name = "E.A.M.S. Station 5"
+    class = "intra-settlement eams"
+    x = 3694
+    y = 3251
+    zoom_level = 2
+    description = ""
+    link = ""
+    from = 2
+[FabriqueDeDabrisTechnologies]
+    name = "Fabrique de D'abris Technologies"
+    class = "misc-poi abri"
+    x = 3642.1875
+    y = 3188.5859375
+    zoom_level = 2
+    description = "The old factory of the D'abris Technologies Pépinfille, their version of the PipBuck 3000. Name means: Shelter Technologies Factory."
+    link = ""
+    from = 14
+[MontEtoile]
+    name = "Mont Étoile"
+    class = "misc-poi"
+    x = 3653.90625
+    y = 3289.375
+    zoom_level = 2
+    description = "An ancient said to be cursed mountain, features an extremely high amount of diverse ruins many of which were never identified. Name means: Mount Star."
+    link = ""
+    from = 14
+[FoinrisCrater]
+    name = "Foinris Crater"
+    class = "misc-poi radiation"
+    x = 3673.75
+    y = 3255.828125
+    zoom_level = 2
+    description = "The impact site of Foinris' balefire bomb."
+    link = ""
+    from = 14
+[Abri8]
+    name = "Abri 8"
+    class = "misc-poi abri"
+    x = 3693.125
+    y = 3127.578125
+    zoom_level = 2
+    description = "The remains of an Abri, now used as an ammo storage compound by Les Libérateurs."
+    link = ""
+    from = 14
+[JeteeDeLaSeine]
+    name = "Jetée de la Seine"
+    class = "misc-poi liberateurs"
+    x = 3700.9375
+    y = 3158.8984375
+    zoom_level = 2
+    description = "A pier controlled by Les Libérateurs. Name means: Seine Pier"
+    link = ""
+    from = 14
+[Abri2]
+    name = "Abri 2"
+    class = "misc-poi abri"
+    x = 3649.53125
+    y = 3215.3046875
+    zoom_level = 2
+    description = "The remains of one of the largest Abri in the wasteland that's recently crashed"
+    link = ""
+    from = 14

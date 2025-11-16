@@ -1,0 +1,54 @@
+[Areiao]
+    name = "Areião"
+    class = "settlement"
+    x = 3032
+    y = 2894
+    zoom_level = 2
+    description = "A tiny settlement built over a white sands part of the Çoen Desert. Name means: Big Sand."
+    link = ""
+    from = 2
+[Museulandia]
+    name = "Museulândia"
+    class = "settlement"
+    x = 3020
+    y = 2930
+    zoom_level = 2
+    description = "A large settlement built over a museum complex. Name means: Museum Land."
+    link = ""
+    from = 2
+[Dirizivel]
+    name = "Dirizível"
+    class = "settlement"
+    x = 3034
+    y = 2975
+    zoom_level = 2
+    description = "A medium settlement built over a crashed airship Ark. Name means a misspelled version of the word Dirigível which means Dirigible."
+    link = ""
+    from = 2
+[PataQuebrada]
+    name = "Pata Quebrada"
+    class = "settlement"
+    x = 3047
+    y = 2900
+    zoom_level = 2
+    description = "A small settlement built over an old sphinx village. Name means: Broken Paw."
+    link = ""
+    from = 2
+[Pedrinhas]
+    name = "Predrinhas"
+    class = "settlement"
+    x = 3057
+    y = 2931
+    zoom_level = 2
+    description = "A small settlement built over an old marble mine. Name means: Little Stones."
+    link = ""
+    from = 2
+[MatoFino]
+    name = "Mato Fino"
+    class = "settlement"
+    x = 3006
+    y = 2953
+    zoom_level = 2
+    description = "A small settlement built over the edge of the grasslands and the desert. Name means: Thinn Bushes."
+    link = ""
+    from = 2
